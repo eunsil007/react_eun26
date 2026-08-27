@@ -1,0 +1,92 @@
+# =========================
+# 1. VS Code (개발 도구 설정)
+# =========================
+.vscode/
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+# 만약 VS Code 관련 설정을 아예 공유하고 싶지 않다면 위 설정을 지우고 .vscode/ 만 남기시면 됩니다.
+
+
+# =========================
+# 2. Python (파이썬 기본 및 캐시)
+# =========================
+# 파이썬 컴파일 및 캐시 파일
+__pycache__/
+*.py[cod]
+*$py.class
+
+# C 엑스텐션 파일
+*.so
+
+# 패키징 / 배포 파일
+.eggs/
+*.egg-info/
+dist/
+build/
+eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+*.manifest
+*.spec
+pip-log.txt
+pip-delete-this-directory.txt
+
+# 단위 테스트 / 커버리지 도구
+.tox/
+.nox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+*.py,cover
+.hypothesis/
+.pytest_cache/
+cover/
+
+# 가상 환경 (Virtual Environment)
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+.env
+.env.local
+.env.*.local
+*.pem
+secret.*
+config.json
+
+
+# =========================
+# 3. Server & Backend (서버 및 데이터 파일)
+# =========================
+# 환경 변수 및 비밀 키 파일
+.env
+.env.local
+
+# 로그 파일
+*.log
+logs/
+
+# 로컬 데이터베이스 파일 (SQLite 등)
+*.sqlite3
+*.db
+
+
+# =========================
+# 1. origin 폴더 안의 모든 파일과 폴더를 무시
+**/origin/*
+
+# 2. 단, origin 폴더 바로 아래에 있는 .json 파일은 예외적으로 포함
+!**/origin/*.json
